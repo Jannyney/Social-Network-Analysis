@@ -1,0 +1,4 @@
+Number of nodes: 16385
+Number of edges: 141371
+Density: 0.00105
+Number of connected components: 350

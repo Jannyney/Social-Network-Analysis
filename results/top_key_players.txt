@@ -1,0 +1,35 @@
+Top actors by Degree Centrality:
+s a: 0.2040
+Humphrey Bogart: 0.0251
+John Carradine: 0.0222
+James Stewart: 0.0215
+Peter Lorre: 0.0208
+Henry Fonda: 0.0206
+John Gielgud: 0.0205
+Gary Cooper: 0.0199
+Cary Grant: 0.0190
+David Niven: 0.0187
+
+Top actors by Closeness Centrality:
+s a: 0.5134
+John Carradine: 0.3986
+John Gielgud: 0.3974
+Charlton Heston: 0.3969
+Henry Fonda: 0.3969
+Burt Lancaster: 0.3966
+Robert Mitchum: 0.3931
+James Stewart: 0.3923
+Vincent Price: 0.3915
+Keenan Wynn: 0.3911
+
+Top actors by Betweenness Centrality:
+s a: 0.4416
+Vincent Price: 0.0110
+Humphrey Bogart: 0.0093
+Jack Nicholson: 0.0092
+John Carradine: 0.0092
+Burt Lancaster: 0.0084
+John Gielgud: 0.0084
+Sean Connery: 0.0078
+Charlton Heston: 0.0077
+Max vonSydow: 0.0074

@@ -1,0 +1,62 @@
+Number of communities detected: 302
+
+Community 1 (size 5249):
+Samuel L. Jackson
+Michael Chaban
+Ross Malinger
+Tim Roth
+Ron Eldridge
+Stephen Lee
+Elizabeth Berkley
+Peter Brocco
+Michael Madsen
+Chris Cooper
+
+Community 2 (size 3806):
+Tab Hunter
+Ann Todd
+Van Heflin
+Vince Barnett
+Murvyn Vrye
+Howard Freeman
+Ray Collins
+John Harkins
+Glen Strange
+Anthony Caruso
+
+Community 3 (size 2411):
+Anouk Aimee
+Marcello Mastroianni
+Jerzy Radziwilowicz
+Norman Bird
+Michele Baumgartner
+Giulio Brogi
+Fritz Lang
+Arthur Wontner
+Jimmy Edwards
+le nain Delphin
+
+Community 4 (size 766):
+David Ackroyd
+Jack Mullaney
+Brock Yates
+Chuck McCann
+Kenneth MacKenna
+Jeremiah Sullivan
+Fran Ryan
+Russel Collins
+Gerry Mulligan
+Chelsea Field
+
+Community 5 (size 405):
+Earl Wilson
+Beach Dickerson
+Melissa Sue Anderson
+Ann Robinson
+Jonathan Haze
+Bodhi Pine Elfman
+Richard Slattery
+Victor Tayback
+Joey Slotnick
+Dom deLuise
+
